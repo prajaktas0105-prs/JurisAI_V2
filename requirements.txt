@@ -1,0 +1,24 @@
+# langchain                # The core framework to chain LLMs with external data.
+# langchain-core
+# langchain-community      # Contains third-party integrations (like loaders and tools).
+# langchain-chroma         # The bridge between LangChain and our Vector Database.(Our Vector Store)
+# langchain-huggingface    # Allows us to run Embedding models locally (saving API costs).
+# langchain-groq
+# sentence-transformers   # The engine that powers HuggingFace embeddings locally.
+# python-dotenv           # Securely loads your API keys from the .env file into the app
+# streamlit>=1.31.0       # The web framework used to build our chat interface.
+# chromadb                # The actual database that stores and searches our text vectors.
+# protobuf~=3.20.3
+
+langchain
+langchain-community
+langchain-classic
+langchain-core
+langchain-chroma
+langchain-groq
+langchain-huggingface
+sentence-transformers
+chromadb
+pymupdf
+streamlit
+python-dotenv
